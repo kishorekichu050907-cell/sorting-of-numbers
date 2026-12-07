@@ -22,14 +22,13 @@ To write and execute an Assembly Language Program for sorting data in Ascending 
 
 ## Program (Ascending order)
 
-```asm
+<img width="952" height="1105" alt="image" src="https://github.com/user-attachments/assets/84d07188-0f56-428f-9265-157fe81a7913" />
 
-
-
-
-```
 ## OUTPUT(Ascending order)
 
+<img width="828" height="1580" alt="image" src="https://github.com/user-attachments/assets/5810bf91-6cf3-4911-8029-015262043776" />
+
+<img width="876" height="399" alt="image" src="https://github.com/user-attachments/assets/554f8ab8-c089-4eb7-b7f7-8033fcb5f3d1" />
 
 
 ---
@@ -47,15 +46,12 @@ To write and execute an Assembly Language Program for sorting data in Ascending 
    - If **Yes**, stop the program.  
 ---
 ## Program (Descending order)
+<img width="913" height="947" alt="image" src="https://github.com/user-attachments/assets/74bd6249-73f9-4022-bd65-3e88d77f641d" />
 
-```asm
-
-
-
-
-```
 ## OUTPUT(Descending order)
+<img width="896" height="266" alt="image" src="https://github.com/user-attachments/assets/ecaabaa0-6ea6-4c61-a7a9-137874d762c4" />
 
+<img width="816" height="1255" alt="image" src="https://github.com/user-attachments/assets/26862f84-497d-4426-af16-80a025f4d451" />
 
 
 ---
